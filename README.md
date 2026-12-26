@@ -3,10 +3,10 @@
 
 [![Deploy to GitHub Pages](https://github.com/arvidl/bilder-ki-matte/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/arvidl/bilder-ki-matte/actions/workflows/deploy-pages.yml)
 
-**Lærernes dag — Universitetet i Bergen, 29. januar 2027 (Sesjon S10)**  
-[Programside for sesjon S10](https://laerernesdag.kulturoperatorene.no/sesjon/s10) · [Lærernes dag](https://laerernesdag.kulturoperatorene.no)
-
-> **Interaktiv nettressurs (GitHub Pages):** `https://arvidl.github.io/bilder-ki-matte/` *(aktiveres når repoet gjøres offentlig og GitHub Pages er slått på under Settings → Pages → GitHub Actions)*
+> **Status:** Ressursen er under aktiv utvikling fram mot **Lærernes dag 29. januar 2027** (*Actively developed ahead of Teachers' Day, 29 January 2027*).  
+> **Forfatter / Author:** [Arvid Lundervold](https://www.uib.no/finn-ansatte/Arvid.Lundervold) ([English UiB profile](https://www.uib.no/en/find-employees/Arvid.Lundervold)), Institutt for biomedisin, Universitetet i Bergen  
+> **Interaktiv nettressurs (GitHub Pages):** **[https://arvidl.github.io/bilder-ki-matte/](https://arvidl.github.io/bilder-ki-matte/)**  
+> **Arrangement:** [Lærernes dag (UiB)](https://laerernesdag.kulturoperatorene.no) · [Programside for sesjon S10](https://laerernesdag.kulturoperatorene.no/sesjon/s10)
 
 ---
 

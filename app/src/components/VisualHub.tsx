@@ -146,6 +146,19 @@ export const VisualHub: React.FC<VisualHubProps> = ({
           <span>{LEVEL_META[level].badge[lang]}</span>
           <span className="hero-level-sep">·</span>
           <span>{LEVEL_META[level].subtitle[lang]}</span>
+          <span className="hero-level-sep">·</span>
+          <a
+            href={
+              lang === "nb"
+                ? "https://www.uib.no/finn-ansatte/Arvid.Lundervold"
+                : "https://www.uib.no/en/find-employees/Arvid.Lundervold"
+            }
+            target="_blank"
+            rel="noreferrer"
+            style={{ color: "#5eead4", textDecoration: "underline" }}
+          >
+            Arvid Lundervold (UiB) ↗
+          </a>
         </div>
       </section>
 

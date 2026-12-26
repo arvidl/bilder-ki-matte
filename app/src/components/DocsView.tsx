@@ -105,6 +105,46 @@ export const DocsView: React.FC<DocsViewProps> = ({ lang, onExportNotebookLm }) 
 
         <div className="docs-link-grid">
           <a
+            href={
+              isNb
+                ? "https://www.uib.no/finn-ansatte/Arvid.Lundervold"
+                : "https://www.uib.no/en/find-employees/Arvid.Lundervold"
+            }
+            target="_blank"
+            rel="noreferrer"
+            className="docs-link-card"
+          >
+            <BookOpen size={16} />
+            <div>
+              <strong>
+                {isNb
+                  ? "Arvid Lundervold · Universitetet i Bergen"
+                  : "Arvid Lundervold · University of Bergen"}
+              </strong>
+              <span>
+                {isNb
+                  ? "uib.no/finn-ansatte/Arvid.Lundervold"
+                  : "uib.no/en/find-employees/Arvid.Lundervold"}
+              </span>
+            </div>
+            <ExternalLink size={14} />
+          </a>
+          <a
+            href="https://github.com/arvidl/bilder-ki-matte"
+            target="_blank"
+            rel="noreferrer"
+            className="docs-link-card"
+          >
+            <BookOpen size={16} />
+            <div>
+              <strong>
+                {isNb ? "Åpent GitHub-repo (kode, notebooks, LaTeX)" : "Open GitHub Repo (code, notebooks, LaTeX)"}
+              </strong>
+              <span>github.com/arvidl/bilder-ki-matte</span>
+            </div>
+            <ExternalLink size={14} />
+          </a>
+          <a
             href="https://laerernesdag.kulturoperatorene.no/sesjon/s10"
             target="_blank"
             rel="noreferrer"
