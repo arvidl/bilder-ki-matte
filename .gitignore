@@ -1,0 +1,34 @@
+# Private working notes
+MyStuff/
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Large raw imaging datasets (downloaded reproducibly via scripts/fetch_data.py)
+data/raw/
+
+# Node / Webapp
+app/node_modules/
+app/dist/
+app/.vite/
+
+# LaTeX build artifacts
+latex/*.aux
+latex/*.bbl
+latex/*.blg
+latex/*.fdb_latexmk
+latex/*.fls
+latex/*.log
+latex/*.out
+latex/*.synctex.gz
+latex/*.toc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp

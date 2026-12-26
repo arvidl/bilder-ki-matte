@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[norsk]{babel}
+\usepackage{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\geometry{margin=2.2cm}
+
+\definecolor{uibblue}{RGB}{24, 72, 128}
+\hypersetup{colorlinks=true, linkcolor=uibblue, urlcolor=uibblue}
+
+\title{\textbf{Bruk av digitale bilder og KI i matematikkundervisningen}\\
+\large Følgeark og lærerveiledning — Lærernes dag 29.\ januar 2027 (UiB, sesjon S10)}
+\author{Arvid Lundervold, Universitetet i Bergen}
+\date{29.\ januar 2027}
+
+\begin{document}
+\maketitle
+
+\section*{Hovedidé: Fra «svart boks» til synlig matematikk}
+Digitale bilder — fra vanlige fotografier til 3D- og 4D medisinske MR-opptak — er i bunn og grunn tabeller og funksjoner av tall i rom og tid: $I(x,y)$, $I(x,y,z)$ og $I(x,y,z,t)$. Moderne multimodale KI-modeller som forstår og genererer både tekst og bilder bygger direkte på de samme matematiske grunnpilarene.
+
+Inspirert av Terence Taos bok \emph{Six Math Essentials: How to Model the World} (2026) organiserer den tilhørende interaktive nettressursen stoffet rundt seks matematiske grunnsøyler på tre nivåer (ungdomsskole, videregående skole og universitet/høyskole), tilgjengelig på norsk (bokmål) og engelsk.
+
+\section*{De tre gjennomgående eksemplene}
+\begin{enumerate}
+  \item \textbf{Kiwi-challenge (7T 3D-MR av hel kiwifrukt):} Hvordan teller vi frøene og måler fruktkjøttet uten å skjære opp frukten? En lavterskel inngang til pikselmatriser, histogrammer, terskling og volum — med direkte analogi til klinisk bildeanalyse.
+  \item \textbf{3D hjerne-MR (MNI ICBM152):} Koordinatsystem i 3D, ortogonale snittplan (aksialt, koronalt, sagittalt), vevsfordelinger og sannsynlighetsbasert segmentering.
+  \item \textbf{DCE-MRI nyre (4D: rom + tid):} Dynamisk kontrastopptak over tid i aorta, nyrebark og nyremarg. Illustrerer funksjoner av tid $C(t)$, derivasjon (opptakshastighet), integrasjon (areal under kurven) og kompartmentmodeller for nyrefiltrasjon (GFR).
+\end{enumerate}
+
+\section*{Kobling til Terence Taos seks søyler og LK20}
+\begin{center}
+\begin{tabular}{p{2.6cm}p{5.5cm}p{6.2cm}}
+\toprule
+\textbf{Tao-søyle} & \textbf{Bilde \& KI-kobling} & \textbf{Eksempel i LK20 (U-skole / VGS)} \\
+\midrule
+1.\ Tall & Pikselverdier ($0\text{--}255$), voksler, bitdybde, tokens & Tallforståelse, tabeller, binære tall, datamengde \\
+2.\ Algebra & Kontrast $a\cdot I + b$, matriser, nevrale lag $\sigma(W\mathbf{x}+\mathbf{b})$ & Lineære funksjoner (1P/1T), matriser og vektorer \\
+3.\ Geometri & 3D-snitt, volum, embedding-rom og kosinuslikhet & Koordinatsystem, vektorer og skalarprodukt (R1/R2) \\
+4.\ Sannsynlighet & Støy, histogrammer, softmax $P(y\mid x)$, usikkerhet & Histogram, relativ frekvens, sannsynlighet (S1/S2) \\
+5.\ Analyse & Sampling, kanter (gradient), Fourier/k-rom, gradientnedstigning & Endringsrate, derivasjon, integrasjon (R1/R2) \\
+6.\ Dynamikk & Kontrastopptak i nyre $C(t)$, Patlak-modell, diffusjonsmodeller & Funksjoner av tid, vekstmodeller, differensialligninger (R2) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Begrepsbank og åpenhet: Lag egne hjelpemidler med KI}
+Nettressursen inneholder en egen søkbar \textbf{begrepsbank} (20 sentrale begreper $\times$ 3 nivåer) med mulighet for å sammenligne definisjoner side om side fra ungdomsskole til universitet.
+
+I tillegg er selve GitHub Pages-applikasjonen et praktisk eksempel på samspill mellom faglærer og KI (her bl.a.\ Google Antigravity / Gemini): faglæreren står for didaktisk design, ekte datasett og matematisk verifisering, mens KI akselererer koding og visualisering. Under \emph{Dokumentasjon \& Bygg med KI} finner du en 5-stegs oppskrift og kopierbare start-prompter slik at du selv kan lage interaktive hjelpemidler tilpasset egen matematikkundervisning.
+
+\section*{Interaktiv ressurs og kode}
+\begin{itemize}
+  \item \textbf{Interaktiv webapplikasjon (GitHub Pages):} \url{https://arvidl.github.io/bilder-ki-matte/}
+  \item \textbf{Kildekode og Jupyter-notebooks (`uv`):} \url{https://github.com/arvidl/bilder-ki-matte}
+  \item \textbf{Bruk med Google NotebookLM:} Alle tekstkilder og dette følgearket kan lastes direkte opp i en egen NotebookLM-notatbok for videre utforsking og tilpasning til egne undervisningsøkter.
+\end{itemize}
+
+\end{document}

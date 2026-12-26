@@ -1,0 +1,29 @@
+[project]
+name = "bilder-ki-matte"
+version = "0.1.0"
+description = "Bruk av digitale bilder og KI i matematikkundervisningen — Lærernes dag 29. januar 2027 (UiB)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Arvid Lundervold" },
+]
+dependencies = [
+    "gdown>=5.2.0",
+    "httpx>=0.28.0",
+    "matplotlib>=3.10.0",
+    "nibabel>=5.3.0",
+    "numpy>=2.2.0",
+    "pillow>=11.0.0",
+    "scikit-learn>=1.6.0",
+    "scipy>=1.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.0",
+    "jupyterlab>=4.3.0",
+]
+
+[tool.uv]
+package = false
